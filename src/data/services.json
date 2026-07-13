@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Corte de cabello",
+    "description": "Corte de cabello clásico a tijera o máquina",
+    "duration": 30,
+    "price": 4500,
+    "category": "peluqueria",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Manicura",
+    "description": "Manicura completa con esmaltado tradicional",
+    "duration": 45,
+    "price": 3800,
+    "category": "estetica",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Masaje descontracturante",
+    "description": "Masaje enfocado en aliviar tensión muscular en espalda y cuello",
+    "duration": 60,
+    "price": 7200,
+    "category": "bienestar",
+    "available": false
+  }
+]
